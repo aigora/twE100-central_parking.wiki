@@ -2,5 +2,5 @@ Para la construcción de los diferentes menús implementados en el código se us
 Como norma general la estructura del menú se define a través de bucles switch en los que se asigna por orden de salida por pantalla las diferentes opciones a una numeración consecutiva.
 
 
-Ejemplo
-![Ejemplo](<a href="https://ibb.co/q7f3fYC"><img src="https://i.ibb.co/q7f3fYC/Captura.jpg" alt="Captura" border="0"></a>)
+
+![Ejemplo](<a href="https://ibb.co/q7f3fYC"><img src="https://i.ibb.co/gmpLpZd/Captura.jpg" alt="Captura" border="0"></a>)
