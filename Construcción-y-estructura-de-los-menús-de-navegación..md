@@ -3,4 +3,4 @@ Como norma general la estructura del menú se define a través de bucles switch 
 
 
 
-![Ejemplo](<a href="https://ibb.co/q7f3fYC"><img src="https://i.ibb.co/gmpLpZd/Captura.jpg" alt="Captura" border="0"></a>)
+Ejemplo<a href="https://ibb.co/q7f3fYC"><img src="https://i.ibb.co/gmpLpZd/Captura.jpg" alt="Captura" border="0"></a>)
