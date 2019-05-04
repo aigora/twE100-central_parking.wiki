@@ -4,7 +4,7 @@ El proyecto consiste en desarrollar un programa informático que permita a Centr
 ## Integrantes del equipo
 Diego Mezquita @Diegome
 
-# Objetivos del trabajo
+## Objetivos del trabajo
 El programa en cuestión permitirá gestionar:
 
 -Plazas libres y ocupadas en función del tipo de vehiculo.
