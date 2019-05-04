@@ -7,7 +7,7 @@ Diego Mezquita @Diegome
 ## Objetivos del trabajo (Conseguidos)
 El programa en cuestión permitirá :
 
-* [Registro de entrada y salida de vehículos a partir de su matricula.](https://github.com/aigora/twE100-central_parking/wiki/1---Presentaci%C3%B3n/_edit)
+* [Registro de entrada y salida de vehículos a partir de su matricula.](https://github.com/aigora/twE100-central_parking/wiki/1.1-Objetivo)
 
 * Registro de las plazas libres y ocupadas mediante listado y gráfico de gestión visual.
 
