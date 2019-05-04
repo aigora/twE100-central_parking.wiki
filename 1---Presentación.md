@@ -4,14 +4,18 @@ El proyecto consiste en desarrollar un programa informático que permita a Centr
 ## Integrantes del equipo
 Diego Mezquita @Diegome
 
-## Objetivos del trabajo
-El programa en cuestión permitirá:
-
-* Gestión de las plazas libres y ocupadas en función del tipo de vehículo mediante listado y gráfico.
+## Objetivos del trabajo (Conseguidos)
+El programa en cuestión permitirá :
 
 * Registro de entrada y salida de vehículos a partir de su matricula.
 
-* Fecha y hora de entrada salida del vehículo.
+* Registro de las plazas libres y ocupadas mediante listado y gráfico de gestión visual.
+
+* Búsqueda y ubicación (mediante gráfico de gestión visual), de vehículos a partir de su matricula.   
+
+* Registro mediante fichero de diversos datos como: numero de plaza, planta de ubicación de la plaza(1,2 o 3) , tipo de plaza, estado de ocupación de la plaza, matricula, fecha y hora de entrada salida de los vehículos registrados.
+
+* Adecuación de la asignación de plaza a la ocupación del parking en función de las plantas (1,2 o 3) y el tipo de vehículo. 
 
 * Tarifa aplicable en función del distintivo ambiental expedido para el vehículo. (Fuente del fichero: sedeapl.dgt.gob.es)
 
@@ -21,3 +25,4 @@ El programa en cuestión permitirá:
 
 
 ## Aclaraciones
+Los objetivos previamente descritos son un breve resumen de las principales funcionalidades logradas tras el desarrollo del programa, descritos en orden de prioridad y desarrollo.
