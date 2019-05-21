@@ -11,7 +11,7 @@ El programa en cuestión permitirá :
 
 * [Registro de las plazas libres y ocupadas mediante listado y gráfico de gestión visual.](https://github.com/aigora/twE100-central_parking/wiki/1.2-Objetivo)
 
-* Búsqueda y ubicación (mediante gráfico de gestión visual), de vehículos a partir de su matricula.   
+* [Búsqueda y ubicación (mediante gráfico de gestión visual), de vehículos a partir de su matricula.](https://github.com/aigora/twE100-central_parking/wiki/1.3-Objetivo)   
 
 * Registro mediante fichero de diversos datos como: numero de plaza, planta de ubicación de la plaza(1,2 o 3) , tipo de plaza, estado de ocupación de la plaza, matricula, fecha y hora de entrada salida de los vehículos registrados.
 
